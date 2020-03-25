@@ -23,4 +23,4 @@ You will be asked for your username, password and email on the server.
 
 Loggin in to the server will have created an auth token. Copy it from the file C:\Users\YourUser\.npmrc.
 
-![AuthToken](Docs/Images/AuthToken.png)
+[[/Docs/Images/AuthToken.png]]
