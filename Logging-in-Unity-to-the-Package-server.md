@@ -21,13 +21,13 @@ You will be asked for your username, password and email on the server.
 
 # Get the auth token
 
-Logging in to the server will have created an auth token. Copy it from the file C:\Users\YourUser\.npmrc.
+Logging in to the server will have created an auth token. Copy it from the file `C:\Users\YourUser\.npmrc`.
 
 ![](Images/AuthToken.png)
 
 # Save the token for Unity
 
-Create or edit the file C:\Users\YourUser\.upmconfig.toml and add the following:
+Create or edit the file `C:\Users\YourUser\.upmconfig.toml` and add the following:
 
 ```
 [npmAuth."http://upm.rodrigovarga.com"]
