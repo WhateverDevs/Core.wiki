@@ -15,7 +15,7 @@ _If you don't have an account on the sever or don't have access to the packages 
 
 Next, you need to open a terminal anywhere and login to the server using npm with the following command:
 
-`npm login --registry=https://upm.rodrigovarga.com`
+`npm login --registry=http://upm.rodrigovarga.com`
 
 You will be asked for your username, password and email on the server.
 
