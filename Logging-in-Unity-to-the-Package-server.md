@@ -7,7 +7,7 @@ Most of the packages are public, but we use some third party paid packages that 
 
 # Download Node
 
-The first step ins installing node on your computer from [https://nodejs.org/en/](https://nodejs.org/en/).
+The first step ins installing node on your computer from [http://nodejs.org/en/](https://nodejs.org/en/).
 
 # Log in to the server
 
