@@ -99,7 +99,8 @@ For Unity to find the server, you'll need to add it to custom scopes of the pack
       "url": "http://upm.rodrigovarga.com",
       "scopes": [
         "whateverdevs",
-        "varguiniano"
+        "varguiniano",
+        "com.yasirkula"
       ]
     }
   ]
