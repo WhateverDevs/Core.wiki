@@ -41,7 +41,7 @@ There are multiple loggable classes included in the Core.
 * LoggableStateMachineBehaviour.
 * LoggableEditorWindow - Only on editor assemblies.
 
-If you need a different loggable class, you can do so by implementing the loggable interface and copying the code from
+If you need a different loggable class, you can do so by implementing the ILoggable interface and copying the code from
 the Loggable class.
 
 # Console Pro
