@@ -84,7 +84,16 @@ Click "Sure" to create it. You will notice that a link.xml file has also been cr
 After this, you have finished installing the basic core functionality, which just includes logging. Other features might
 require additional setup that you will find explained on their respective pages.
 
+## Assembly setups
+
+We recommend using assemblies for every piece of code you write. In most cases you reference the Core in one of your
+assemblies, you will want to override the dll references and reference the Log4Net, Zenject and Odin Attributes dlls.
+
+![](Images/Setup/Assemblies.png)
+
 ## Recommendations
 
-We recommend to also install the [Default Toolbar Buttons package](https://github.com/WhateverDevs/DefaultToolbarButtons) to help you with navigating through the editor. While this is
-not necessary to use the core, other pages on this wiki might have tutorials using this buttons.
+We recommend to also install
+the [Default Toolbar Buttons package](https://github.com/WhateverDevs/DefaultToolbarButtons) to help you with navigating
+through the editor. While this is not necessary to use the core, other pages on this wiki might have tutorials using
+this buttons.
