@@ -10,7 +10,7 @@ one to provide more functionality.
 # Using the logger
 
 To use the logger, you just need to inherit from a Loggable class and provide the inheriting class as a generic. Then
-you can access the Logger object. If you are on a static method, you can access the StaticLoggerObject.
+you can access the Logger object. If you are on a static method, you can access the StaticLogger object.
 
 ````c#
 using WhateverDevs.Core.Runtime.Common;
