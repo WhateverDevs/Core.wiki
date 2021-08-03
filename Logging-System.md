@@ -71,7 +71,7 @@ on its early stages of development and it's ugly as hell.
 
 # Error event
 
-The AppEventsListener singleton has an event that is raised every time an error or exception is logged, allowing you to
+The [AppEventsListener](https://github.com/WhateverDevs/Core/blob/master/Runtime/Common/AppEventsListener.cs) singleton has an event that is raised every time an error or exception is logged, allowing you to
 connect to it and show error screens to the users.
 
 ````c#
