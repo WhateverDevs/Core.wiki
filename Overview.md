@@ -1,0 +1,1 @@
+This is the Core of all WhateverDevs' framework. It contains all the basic funcionality that we use accross all our modules and projects.
