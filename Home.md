@@ -66,10 +66,10 @@ get packages from on the top, under "My Registries".
 
 > Sometimes Unity doesn't get this right away, if you are not seeing the "My Registries" option, try closing Unity, deleting the Library folder from the project and opening Unity again. If it still doesn't show up, don't worry, keep going.
 
-Before installing the core package, uninstall Unity's Version Control package, which comes installed by default. There
+>Before installing the core package, uninstall Unity's Version Control package, which comes installed by default. There
 is currently a bug with a Plastic dll that makes both plugins incompatible, but it shouldn't affect you in any way.
 
-Now it's time to install the Core package. You can selected on the list under "My Registries".
+Now it's time to install the Core package. You can select it on the list under "My Registries".
 
 > If you don't see the "My Registries" option, open the manifest.json file under the Packages folder, add the following line to the dependencies and go back to Unity.
 > ````json
