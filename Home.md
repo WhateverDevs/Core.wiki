@@ -71,7 +71,7 @@ is currently a bug with a Plastic dll that makes both plugins incompatible, but 
 
 Now it's time to install the Core package. You can selected on the list under "My Registries".
 
-> If you don't see the "My Registries" option, open the manifest.json file under the Packaged folder, add the following line to the dependencies and go back to Unity.
+> If you don't see the "My Registries" option, open the manifest.json file under the Packages folder, add the following line to the dependencies and go back to Unity.
 > ````json
 > "whateverdevs.core": "0.0.91",
 >````
@@ -86,5 +86,5 @@ require additional setup that you will find explained on their respective pages.
 
 ## Recommendations
 
-We recommend to also install the Toolbar Buttons package to help you with navigating through the editor. While this is
+We recommend to also install the [Default Toolbar Buttons package](https://github.com/WhateverDevs/DefaultToolbarButtons) to help you with navigating through the editor. While this is
 not necessary to use the core, other pages on this wiki might have tutorials using this buttons.
