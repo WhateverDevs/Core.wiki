@@ -45,4 +45,4 @@ It should look like this:
 
 # Add the server to your project manifest
 
-You can see how to add the registry to your project on the Setup page.
+You can see how to add the registry to your project on the [Setup page](https://github.com/WhateverDevs/Core/wiki#setup).
