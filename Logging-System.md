@@ -35,14 +35,14 @@ namespace WhateverDevs.CoreTutorial.Runtime
 
 There are multiple loggable classes included in the Core.
 
-* Loggable - Pure .NET.
-* LoggableMonoBehaviour.
-* LoggableScriptableObject.
-* LoggableStateMachineBehaviour.
-* LoggableEditorWindow - Only on editor assemblies.
+* [Loggable](https://github.com/WhateverDevs/Core/blob/master/Runtime/Common/Loggable.cs) - Pure .NET.
+* [LoggableMonoBehaviour](https://github.com/WhateverDevs/Core/blob/master/Runtime/Common/LoggableMonoBehaviour.cs).
+* [LoggableScriptableObject](https://github.com/WhateverDevs/Core/blob/master/Runtime/Common/LoggableScriptableObject.cs).
+* [LoggableStateMachineBehaviour](https://github.com/WhateverDevs/Core/blob/master/Runtime/Common/LoggableStateMachineBehaviour.cs).
+* [LoggableEditorWindow](https://github.com/WhateverDevs/Core/blob/master/Editor/Common/LoggableEditorWindow.cs) - Only on editor assemblies.
 
-If you need a different loggable class, you can do so by implementing the ILoggable interface and copying the code from
-the Loggable class.
+If you need a different loggable class, you can do so by implementing the [ILoggable](https://github.com/WhateverDevs/Core/blob/master/Runtime/Common/ILoggable.cs) interface and copying the code from
+the [Loggable](https://github.com/WhateverDevs/Core/blob/master/Runtime/Common/Loggable.cs) class.
 
 # Console Pro
 
