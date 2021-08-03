@@ -42,7 +42,7 @@ pushing functionality to 2021.1 and up.
 
 ## Downloading the package
 
-> This part will work for you if you have access to the WhateverDev's package registry and have set it up on your computer. If not, you will have to figure it out yourself.
+> This part will work for you if you have access to the WhateverDev's package registry and [have set it up on your computer](https://github.com/WhateverDevs/Core/wiki/Logging-in-Unity-to-the-Package-server). If not, you will have to figure it out yourself.
 
 Once you have created the project, open the package manager and click the gear button to open settings.
 
