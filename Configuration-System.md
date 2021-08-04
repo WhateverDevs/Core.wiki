@@ -67,7 +67,7 @@ will name it "Test.cfg". We will also fill some dummy data on the config data th
 ## Saving and loading the configuration
 
 Now we need some persisters so that our configuration can be saved and loaded. The configuration system already comes
-with two specific persister configurations that we can use.
+with two specific configuration persisters that we can use.
 The [ConfigurationJsonFilePersisterOnLocalFolder](https://github.com/WhateverDevs/Core/blob/master/Runtime/Configuration/ConfigurationJsonFilePersisterOnLocalFolder.cs)
 will allow us to persist the configuration as a json into a folder next to the executable and
 the [ConfigurationJsonFilePersisterOnPersistentDataPath](https://github.com/WhateverDevs/Core/blob/master/Runtime/Configuration/ConfigurationJsonFilePersisterOnPersistentDataPath.cs)
