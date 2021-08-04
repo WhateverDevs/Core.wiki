@@ -13,7 +13,7 @@ Bellow is a summary of all the features included in this core.
 ## Runtime tools
 
 * [Logging system](https://github.com/WhateverDevs/Core/wiki/Logging-System).
-* Serialization system.
+* [Serialization system](https://github.com/WhateverDevs/Core/wiki/Serialization(.
 * Persistence system.
 * Configuration system.
 * Versioning system.
@@ -32,8 +32,8 @@ Bellow is a summary of all the features included in this core.
 
 # Setup
 
-You will need basic knowledge about how Extenject works to use this Core. You can have a look at Extenject's
-documentation.
+You will need basic knowledge about how Extenject works to use this Core. You can have a look at [Extenject's
+documentation](https://github.com/modesttree/Zenject).
 
 Also, Infallible Code has a really good beginners tutorial: https://www.youtube.com/watch?v=6tn8pMQuxEk
 
