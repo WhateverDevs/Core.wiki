@@ -13,7 +13,7 @@ class provides the abstract functionality for creating an scriptable that can be
 # Practical example
 
 We already have implemented a persister that saves the data as a json to a local file.
-The [JsonPersister](https://github.com/WhateverDevs/Core/blob/master/Runtime/Persistence/JsonFilePersister.cs) receives
+The [JsonFilePersister](https://github.com/WhateverDevs/Core/blob/master/Runtime/Persistence/JsonFilePersister.cs) receives
 an injection of
 the [JsonSerializer](https://github.com/WhateverDevs/Core/blob/master/Runtime/Serialization/JsonSerializer.cs) and saves
 and loads the data as json files.
