@@ -183,7 +183,7 @@ namespace Varguiniano.HeberGoesBackOnAnAdventure.Runtime.Configuration
 }
 ````
 
-As you can see, we first inject the data path persister in the configurations that we want to have a use override, then
+As you can see, we first inject the data path persister in the configurations that we want to have a user override, then
 we inject the local folder on all of them. Finally, we call the installer on the base class to finish the setup.
 
 This is how the installer looks like on its inspector:
