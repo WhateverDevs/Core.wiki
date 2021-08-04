@@ -91,7 +91,7 @@ scriptables with Create/WhateverDevs/Persistence/ConfigurationJsonFileOnLocal an
 Create/WhateverDevs/Persistence/ConfigurationJsonFilePersistentDataPath respectively. They will both need a reference to
 a [json serializer scriptable](https://github.com/WhateverDevs/Core/wiki/Serialization#using-the-json-serializer).
 
-Once you have created them go back your configuration scriptable and click on the arrow on the right of the "Save"
+Once you have created them go back to your configuration scriptable and click on the arrow on the right of the "Save"
 button. These are the parameters for the Save method. Odin will prompt you to create a PersisterScriptable array as
 parameter and then you will be able to add persisters to the array. Let's add both persisters. First the data path and
 then the local folder.
