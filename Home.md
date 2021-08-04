@@ -17,7 +17,7 @@ Bellow is a summary of all the features included in this core.
 * [Persistence system](https://github.com/WhateverDevs/Core/wiki/Persistence).
 * [Configuration system](https://github.com/WhateverDevs/Core/wiki/Configuration-System).
 * [Versioning system](https://github.com/WhateverDevs/Core/wiki/Versioning).
-* Properly implemented singleton pattern.
+* [Properly implemented singleton pattern](https://github.com/WhateverDevs/Core/wiki/Singleton).
 * Extended data structures.
 * Extended Extenject functionality.
 * Extended UI functionality.
