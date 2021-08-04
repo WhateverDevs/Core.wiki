@@ -16,6 +16,12 @@ When building, you will be prompted for updating the minor version number so you
 This version asset can be used on your project for version checking as you want. The easiest way is to add a
 [VersionInstaller](https://github.com/WhateverDevs/Core/blob/master/Runtime/Build/VersionInstaller.cs) to your project
 context. You can create the installer with Create/WhateverDevs/DI/Version. It just needs a reference to the version.
+Then you can use the version on your scripts by injecting it.
+
+````c#
+[Inject]
+public Version Version;
+````
 
 A simple example of using the version is displaying it on screen. You can attach
 the [DisplayVersionOnText](https://github.com/WhateverDevs/Core/blob/master/Runtime/Ui/DisplayVersionOnText.cs)
