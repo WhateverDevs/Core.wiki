@@ -21,7 +21,7 @@ Below is a summary of all the features included in this core.
 * [Extended data structures](https://github.com/WhateverDevs/Core/wiki/DataStructures).
 * [Extended Extenject functionality](https://github.com/WhateverDevs/Core/wiki/Extenject).
 * [Extended UI functionality](https://github.com/WhateverDevs/Core/wiki/Ui).
-* Other functionality.
+* [Other functionality](https://github.com/WhateverDevs/Core/wiki/Other-Functionality).
 
 ## Editor Tools
 
