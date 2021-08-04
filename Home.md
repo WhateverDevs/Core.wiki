@@ -20,7 +20,7 @@ Below is a summary of all the features included in this core.
 * [Properly implemented singleton pattern](https://github.com/WhateverDevs/Core/wiki/Singleton).
 * [Extended data structures](https://github.com/WhateverDevs/Core/wiki/DataStructures).
 * [Extended Extenject functionality](https://github.com/WhateverDevs/Core/wiki/Extenject).
-* Extended UI functionality.
+* [Extended UI functionality](https://github.com/WhateverDevs/Core/wiki/Ui).
 * Other functionality.
 
 ## Editor Tools
