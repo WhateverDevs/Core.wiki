@@ -26,7 +26,7 @@ Below is a summary of all the features included in this core.
 ## Editor Tools
 
 * [Build processing hooks](https://github.com/WhateverDevs/Core/wiki/Build-Proccessing-Hooks).
-* Editor cache cleaning.
+* [Editor cache cleaning](https://github.com/WhateverDevs/Core/wiki/Editor-Cache-Cleaning).
 * Missing script searcher.
 * Other functionality.
 
