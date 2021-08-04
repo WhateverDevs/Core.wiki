@@ -73,7 +73,7 @@ will allow us to persist the configuration as a json into a folder next to the e
 the [ConfigurationJsonFilePersisterOnPersistentDataPath](https://github.com/WhateverDevs/Core/blob/master/Runtime/Configuration/ConfigurationJsonFilePersisterOnPersistentDataPath.cs)
 will allow us to persist it as a json on the app's persistent data path.
 
-The reasons behind using this two is configurations we want to update vs configurations we want the user to customize
+The reasons behind using these two is configurations we want to update vs configurations we want the user to customize
 and not get overriden by updates. We usually inject the local folder persister to all configurations, that way they
 always have a default that gets overriden when we push an app update. For the configurations that we don't won't to be
 overriden, like for example the language the app is displayed in, we also inject the persistent data path persister.
