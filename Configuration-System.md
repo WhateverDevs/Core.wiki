@@ -67,13 +67,13 @@ will name it "Test.cfg". We will also fill some dummy data on the config data th
 ## Saving and loading the configuration
 
 Now we need some persisters so that our configuration can be saved and loaded. The configuration system already comes
-with two specific persister configurations that we can use.
+with two specific configuration persisters that we can use.
 The [ConfigurationJsonFilePersisterOnLocalFolder](https://github.com/WhateverDevs/Core/blob/master/Runtime/Configuration/ConfigurationJsonFilePersisterOnLocalFolder.cs)
 will allow us to persist the configuration as a json into a folder next to the executable and
 the [ConfigurationJsonFilePersisterOnPersistentDataPath](https://github.com/WhateverDevs/Core/blob/master/Runtime/Configuration/ConfigurationJsonFilePersisterOnPersistentDataPath.cs)
 will allow us to persist it as a json on the app's persistent data path.
 
-The reasons behind using this two is configurations we want to update vs configurations we want the user to customize
+The reasons behind using these two is configurations we want to update vs configurations we want the user to customize
 and not get overriden by updates. We usually inject the local folder persister to all configurations, that way they
 always have a default that gets overriden when we push an app update. For the configurations that we don't won't to be
 overriden, like for example the language the app is displayed in, we also inject the persistent data path persister.
@@ -91,7 +91,7 @@ scriptables with Create/WhateverDevs/Persistence/ConfigurationJsonFileOnLocal an
 Create/WhateverDevs/Persistence/ConfigurationJsonFilePersistentDataPath respectively. They will both need a reference to
 a [json serializer scriptable](https://github.com/WhateverDevs/Core/wiki/Serialization#using-the-json-serializer).
 
-Once you have created them go back your configuration scriptable and click on the arrow on the right of the "Save"
+Once you have created them go back to your configuration scriptable and click on the arrow on the right of the "Save"
 button. These are the parameters for the Save method. Odin will prompt you to create a PersisterScriptable array as
 parameter and then you will be able to add persisters to the array. Let's add both persisters. First the data path and
 then the local folder.
@@ -183,7 +183,7 @@ namespace Varguiniano.HeberGoesBackOnAnAdventure.Runtime.Configuration
 }
 ````
 
-As you can see, we first inject the data path persister in the configurations that we want to have a use override, then
+As you can see, we first inject the data path persister in the configurations that we want to have a user override, then
 we inject the local folder on all of them. Finally, we call the installer on the base class to finish the setup.
 
 This is how the installer looks like on its inspector:
@@ -238,7 +238,7 @@ Now add it to the project context and you are ready to hit play.
 
 ![](Images/Configuration/ProjectContext.png)
 
-After clicking play, open the inspector of you configuration asset. You'll see the buttons have now changed.
+After clicking play, open the inspector of your configuration asset. You'll see the buttons have now changed.
 
 ![](Images/Configuration/InjectedPersisters.png)
 
