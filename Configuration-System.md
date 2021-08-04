@@ -238,7 +238,7 @@ Now add it to the project context and you are ready to hit play.
 
 ![](Images/Configuration/ProjectContext.png)
 
-After clicking play, open the inspector of you configuration asset. You'll see the buttons have now changed.
+After clicking play, open the inspector of your configuration asset. You'll see the buttons have now changed.
 
 ![](Images/Configuration/InjectedPersisters.png)
 
