@@ -70,7 +70,7 @@ Converts a Vector3 list to a Vector2 list.
 
 Converts a Vector2 list to a Vector3 list.
 
-### Arrays
+### Array
 
 #### ResizeArray(int rows, int cols)
 
