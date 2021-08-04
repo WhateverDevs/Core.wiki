@@ -13,7 +13,7 @@ Bellow is a summary of all the features included in this core.
 ## Runtime tools
 
 * [Logging system](https://github.com/WhateverDevs/Core/wiki/Logging-System).
-* [Serialization system](https://github.com/WhateverDevs/Core/wiki/Serialization(.
+* [Serialization system](https://github.com/WhateverDevs/Core/wiki/Serialization).
 * Persistence system.
 * Configuration system.
 * Versioning system.
