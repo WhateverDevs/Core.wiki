@@ -26,7 +26,7 @@ We then have the [JsonSerializerScriptable](https://github.com/WhateverDevs/Core
 To use the json serializer on editor, just create one with Create/WhateverDevs/Serializers/Json and reference it where
 needed.
 
-Yo use the json serializer on runtime. Add a reference to ISerializer<string> where you need it and tell Extenject to
+To use the json serializer on runtime. Add a reference to ISerializer<string> where you need it and tell Extenject to
 inject it.
 
 ````c#
