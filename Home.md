@@ -8,7 +8,7 @@ package manager, but you may want to change your approach on your fork.
 
 We also use TextMesh Pro and the Extended Editor from Varguiniano, which are free/open.
 
-Bellow is a summary of all the features included in this core.
+Below is a summary of all the features included in this core.
 
 ## Runtime tools
 
