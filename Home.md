@@ -74,7 +74,7 @@ Now it's time to install the Core package. You can select it on the list under "
 
 > If you don't see the "My Registries" option, open the manifest.json file under the Packages folder, add the following line to the dependencies and go back to Unity.
 > ````json
-> "whateverdevs.core": "0.0.91",
+> "whateverdevs.core": "0.2.19",
 >````
 
 ## Setting basic configurations
