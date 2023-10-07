@@ -54,6 +54,14 @@ namespace WhateverDevs.CoreTutorial.Runtime.Configuration
         public string SomeString;
 
         public int SomeInt;
+
+        // Necessary since version 0.3.0.
+        protected override TConfigurationData Clone<TConfigurationData>() =>
+            new TestConfigurationData
+            {
+                SomeString = SomeString,
+                SomeInt = SomeInt
+            } as TConfigurationData;
     }
 }
 ````
@@ -63,6 +71,12 @@ configuration, this can be used by persisters as a file name or an entry on a da
 will name it "Test.cfg". We will also fill some dummy data on the config data that is currently loaded.
 
 ![](Images/Configuration/CreatingConfig.png)
+
+### Default values
+
+> Available since 0.3.0.
+
+Configurations now have default values that will be used when run in devices that don't have a previous config file.
 
 ## Saving and loading the configuration
 
