@@ -13,6 +13,7 @@ Below is a summary of all the features included in this core.
 ## Runtime tools
 
 * [Logging system](https://github.com/WhateverDevs/Core/wiki/Logging-System).
+* [Whatever Behaviour](https://github.com/WhateverDevs/Core/wiki/WhateverBehaviour).
 * [Serialization system](https://github.com/WhateverDevs/Core/wiki/Serialization).
 * [Persistence system](https://github.com/WhateverDevs/Core/wiki/Persistence).
 * [Configuration system](https://github.com/WhateverDevs/Core/wiki/Configuration-System).
