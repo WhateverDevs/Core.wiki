@@ -1,3 +1,5 @@
+> Available since 0.4.2.
+
 This is our custom implementation of Monobehaviour, providing some aditional functionality. To use it, just inherit from it:
 
 ````c#
