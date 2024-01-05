@@ -17,7 +17,7 @@ using WhateverDevs.Core.Runtime.Common;
 
 namespace WhateverDevs.CoreTutorial.Runtime
 {
-    public class LoggerTest : LoggableMonoBehaviour<LoggerTest>
+    public class LoggerTest : LoggableMonoBehaviour<LoggerTest> // Or inherit from WhateverBehaviour and get even more functionality.
     {
         private void OnEnable()
         {
@@ -63,11 +63,6 @@ All logs passed through the logging system will have:
 
 The log dump file can be found at the app's persistent data path, under the logs folder. There will be a log file for
 each app run.
-
-# External terminal
-
-We are developing a [terminal](https://github.com/WhateverDevs/Terminal) to connect to the logger at any time but it is
-on its early stages of development and it's ugly as hell.
 
 # Error event
 
