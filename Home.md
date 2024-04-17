@@ -40,7 +40,7 @@ documentation](https://github.com/modesttree/Zenject).
 Also, Infallible Code has a really good beginners tutorial: https://www.youtube.com/watch?v=6tn8pMQuxEk
 
 Let's start with setting up from an empty project. You can create it on any Unity version you want, but we are right now
-pushing functionality to 2021.1 and up.
+pushing functionality to 2022.3 and up.
 
 ## Downloading the package
 
